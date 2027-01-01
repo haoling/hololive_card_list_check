@@ -3,8 +3,8 @@
 //   ここでの APP_VERSION はもう更新検知には使われない。
 //   更新履歴として意味のある変更をしたときだけ、人間が手動で上げればよい。
 
-const APP_VERSION = "4.28.2";
-const VERSION_DESCRIPTION = "カードデータ自動更新（2026-09-13）";
+const APP_VERSION = "4.28.3";
+const VERSION_DESCRIPTION = "カードデータ自動更新（2027-01-01）";
 
 // ✅ 更新内容の詳細情報（更新履歴の備忘録。UIからは参照されない）
 const UPDATE_DETAILS = {
